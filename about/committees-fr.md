@@ -14,7 +14,7 @@ La mission des comités de l'association est de soutenir les activités de l'ass
 
 ##### Membres actuels
 * Président et représentant du conseil d’administration : Martin Croteau
-* Membres : John Calvert, Kathryn Harper, Jim Thompson
+* Membres : John Calvert, Jim Thompson
 
 ##### Activités
 1. Gestion du site Web de l’association
