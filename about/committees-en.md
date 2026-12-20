@@ -14,7 +14,7 @@ The mission of the Association's Committees is to support the lake associationâ€
 
 ##### Current Members
 * Chair and Board Representative: Martin Croteau
-* Members: John Calvert, Jim Thompson
+* Members: Kathryn Harper, John Calvert, Jim Thompson
 
 ##### Activities
 1. Maintain the Association's website
